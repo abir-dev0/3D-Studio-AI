@@ -37,8 +37,3 @@ Thumbs.db
 .vscode/
 ~$*
 *.tsbuildinfo
-
-# Superseded local PDF drafts (keep final approved deliverables in Git)
-report/Rapport_Final_3D_Studio_AI.pdf
-report/Rapport_EMSI_3D_Studio_AI.pdf
-docs/3D_Studio_AI_Soutenance_Slides.pdf
