@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+backend/.venv/
+backend/studio3d.db
+backend/.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Heavy datasets & 3D binary models (never commit large files to Git)
+*.ply
+*.ply.gz
+*.zip
+*.tar.gz
+*.off
+*.mp4
+data/middlebury/*
+!data/middlebury/.gitkeep
+data/modelnet10/*
+!data/modelnet10/.gitkeep
+
+# Generated runtime outputs
+outputs/generated/*
+outputs/reconstructions/*
+outputs/compressed/*
+!outputs/generated/.gitkeep
+!outputs/reconstructions/.gitkeep
+!outputs/compressed/.gitkeep
+
+# OS, Office & IDE temp files
+.DS_Store
+Thumbs.db
+.vscode/
+~$*
+*.tsbuildinfo
+
+# Superseded local PDF drafts (keep final approved deliverables in Git)
+report/Rapport_Final_3D_Studio_AI.pdf
+report/Rapport_EMSI_3D_Studio_AI.pdf
+docs/3D_Studio_AI_Soutenance_Slides.pdf

@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: #1f293d;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0b0e16;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #253049;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+.studio-card {
+  @apply rounded-xl border border-slate-800/80 bg-obsidian-900/95 shadow-sm;
+}
+
+.studio-input {
+  @apply w-full rounded-lg border border-slate-700/80 bg-obsidian-950 px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:border-sky-500 focus:outline-none focus:ring-1 focus:ring-sky-500/40;
+}
+
+.studio-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-sky-500 px-4 py-2 text-sm font-medium text-slate-950 transition-colors hover:bg-sky-400 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.studio-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-700/90 bg-obsidian-800 px-3.5 py-2 text-sm font-medium text-slate-200 transition-colors hover:border-slate-600 hover:bg-obsidian-750 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.studio-btn-danger {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-rose-500/30 bg-rose-500/10 px-3 py-1.5 text-sm font-medium text-rose-300 transition-colors hover:bg-rose-500/20 disabled:opacity-50;
+}

@@ -1,0 +1,40 @@
+# Configuration — Reconstruction 3D (Middlebury Temple · COLMAP + 3DGS)
+dataset:
+  name: "Middlebury Multi-View Stereo — Temple of the Dioskouroi"
+  resolution: "640x480"
+  ground_truth_resolution_m: 0.00025
+  variants:
+    templeRing:
+      views: 47
+      size_mb: 11
+      url: "https://vision.middlebury.edu/mview/data/data/templeRing.zip"
+      recommended: true
+    temple:
+      views: 312
+      size_mb: 77
+      url: "https://vision.middlebury.edu/mview/data/data/temple.zip"
+      recommended: false
+    templeSparseRing:
+      views: 16
+      size_mb: 4
+      url: "https://vision.middlebury.edu/mview/data/data/templeSparseRing.zip"
+      recommended: false
+  strict_variant_isolation: true
+
+colmap:
+  camera_model: "PINHOLE"
+  single_camera: 1
+  max_num_features: 8192
+  guided_matching: 1
+  min_num_matches: 10
+  calibrated_fallback: "point_triangulator"
+
+gaussian_splatting:
+  implementation: "graphdeco-inria/gaussian-splatting"
+  iterations: 7000
+  sh_degree: 3
+  eval_split: true
+  hardware:
+    platform: "Kaggle Notebook"
+    gpu: "NVIDIA Tesla T4 (15 Go VRAM, utilisation < 6 Go VRAM <= 12 Go max)"
+    cuda_arch_auto: true

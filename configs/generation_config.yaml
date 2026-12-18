@@ -1,0 +1,27 @@
+# Configuration — Expériences de génération 3D (ModelNet10)
+dataset:
+  name: "Princeton ModelNet10 (sous-ensemble documenté)"
+  categories:
+    - chair
+    - table
+    - sofa
+    - airplane
+    - bed
+  normalization:
+    centered: true
+    bounding_box_extent: 1.0
+
+voxels:
+  engine: "Open3D VoxelGrid"
+  resolutions: [16, 24, 32, 48]
+  default_resolution: 24
+  export_formats: ["ply", "obj"]
+
+point_clouds:
+  engine: "Open3D TriangleMesh Sampling"
+  point_counts: [1024, 2048, 4096]
+  default_num_points: 2048
+  sampling_methods: ["poisson_disk", "uniform"]
+  default_sampling_method: "poisson_disk"
+  estimate_normals: true
+  export_formats: ["ply", "obj"]

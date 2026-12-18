@@ -1,0 +1,96 @@
+{
+  "generation_benchmarks": [
+    {
+      "category": "chair",
+      "label_fr": "Chaise",
+      "voxels_16": 494,
+      "voxels_16_ms": 18.75,
+      "voxels_24": 1004,
+      "voxels_24_ms": 8.41,
+      "voxels_32": 1692,
+      "voxels_32_ms": 11.32,
+      "pcd_1024_ms": 191.98,
+      "pcd_2048_poisson_ms": 359.41,
+      "pcd_2048_uniform_ms": 10.3
+    },
+    {
+      "category": "table",
+      "label_fr": "Table",
+      "voxels_16": 310,
+      "voxels_16_ms": 21.24,
+      "voxels_24": 1055,
+      "voxels_24_ms": 9.5,
+      "voxels_32": 2010,
+      "voxels_32_ms": 14.29,
+      "pcd_1024_ms": 434.58,
+      "pcd_2048_poisson_ms": 541.19,
+      "pcd_2048_uniform_ms": 9.39
+    },
+    {
+      "category": "sofa",
+      "label_fr": "Canapé",
+      "voxels_16": 665,
+      "voxels_16_ms": 23.66,
+      "voxels_24": 1689,
+      "voxels_24_ms": 11.11,
+      "voxels_32": 3148,
+      "voxels_32_ms": 21.2,
+      "pcd_1024_ms": 747.99,
+      "pcd_2048_poisson_ms": 1000.26,
+      "pcd_2048_uniform_ms": 21.18
+    },
+    {
+      "category": "airplane",
+      "label_fr": "Avion",
+      "voxels_16": 180,
+      "voxels_16_ms": 9.48,
+      "voxels_24": 444,
+      "voxels_24_ms": 9.69,
+      "voxels_32": 636,
+      "voxels_32_ms": 12.89,
+      "pcd_1024_ms": 330.58,
+      "pcd_2048_poisson_ms": 457.05,
+      "pcd_2048_uniform_ms": 15.31
+    },
+    {
+      "category": "bed",
+      "label_fr": "Lit",
+      "voxels_16": 824,
+      "voxels_16_ms": 21.8,
+      "voxels_24": 1934,
+      "voxels_24_ms": 16.61,
+      "voxels_32": 3466,
+      "voxels_32_ms": 25.35,
+      "pcd_1024_ms": 348.0,
+      "pcd_2048_poisson_ms": 543.26,
+      "pcd_2048_uniform_ms": 7.8
+    }
+  ],
+  "point_cloud_compression": {
+    "model": "Avion — Nuage de points (2 048 -> 1 024 pts)",
+    "original_bytes": 49324,
+    "compressed_bytes": 24748,
+    "gzip_bytes": 22006,
+    "ply_reduction_pct": 49.83,
+    "gzip_reduction_pct": 55.38
+  },
+  "gaussian_splat_compression_benchmark_50k": {
+    "original_gaussians": 50000,
+    "compressed_gaussians": 35000,
+    "original_size_bytes": 11801476,
+    "compressed_size_bytes": 1960361,
+    "gzip_size_bytes": 613571,
+    "ply_reduction_pct": 83.39,
+    "gzip_reduction_pct": 94.8,
+    "processing_time_ms": 131.41
+  },
+  "middlebury_temple_ring": {
+    "variant": "templeRing",
+    "available_locally": true,
+    "views": 47,
+    "resolution": "640x480",
+    "archive_size_mb": 11.17,
+    "calibrated_cameras": 47,
+    "focal_length_px": 1520.4
+  }
+}

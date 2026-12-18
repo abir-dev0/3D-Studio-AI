@@ -1,0 +1,23 @@
+# Configuration — Compression et évaluation des performances
+gaussian_splatting_compression:
+  opacity_threshold: 0.15
+  strip_sh_rest: true        # Réduit 62 -> 17 flottants par Gaussienne (-72.6 %)
+  enable_gzip: true
+  gzip_level: 6
+
+generated_models_compression:
+  keep_ratios: [0.25, 0.50, 0.75]
+  default_keep_ratio: 0.50
+  enable_gzip: true
+  gzip_level: 6
+
+evaluation:
+  metrics:
+    - original_size_bytes
+    - compressed_size_bytes
+    - gzip_size_bytes
+    - primitive_count_before_after
+    - processing_time_ms
+    - load_time_ms
+    - webgl_rendering_fps
+    - psnr_db
